@@ -1,4 +1,4 @@
-# Polymarket (polymarket)
+# Polymarket
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,174 +66,147 @@
 
 Polymarket is a decentralized prediction-market platform built on Polygon where users buy and sell binary outcome shares in real-world events. Settlement is on-chain via the UMA optimistic oracle, while order matching runs through a hybrid central-limit order book (CLOB). Developer surface includes the CLOB API for order placement and market data, the Gamma API for market and event metadata, a Data API for historical and analytical reads, a WebSocket stream, and official CLOB client SDKs in TypeScript, Python, and Rust.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/polymarket/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/polymarket/refs/heads/main/apis.yml)
+**Areas:** Prediction Markets · DeFi · Polygon · Order Book · Cryptocurrency · Markets · Polymarket · Real-Time
 
-## Tags
+## Polymarket on APIs.io
 
-- Prediction Markets
-- DeFi
-- Polygon
-- Order Book
-- Crypto
-- Markets
+Everything profiled for Polymarket is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/polymarket/](https://apis.io/providers/polymarket/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (11)
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-05-29
+- [Polymarket CLOB API](https://apis.io/apis/polymarket/clob-api/) — Central-limit order book REST API for Polymarket - place, cancel, and query orders, list markets and tokens, fetch order books and trades, and look up user…
+- [Polymarket Gamma API](https://apis.io/apis/polymarket/gamma-api/) — Read-only metadata API for markets, events, tags, and categories - the surface that powers polymarket.com's listings and search. Useful for discovery and…
+- [Polymarket Data API](https://apis.io/apis/polymarket/data-api/) — Historical and analytical data API exposing trades, prices, volumes, holders, and time-series aggregates across Polymarket markets, intended for research,…
+- [Polymarket WebSocket](https://apis.io/apis/polymarket/websocket/) — Real-time streaming feed for order book updates, trades, and market events on the Polymarket CLOB - used by trading clients to maintain a live view of the…
+- [py-clob-client (Python SDK)](https://apis.io/apis/polymarket/py-clob-client/) — Official Python SDK for the Polymarket CLOB API - wallet signing, EIP-712 order construction, place / cancel / query, and market data helpers.
+- [clob-client (TypeScript SDK)](https://apis.io/apis/polymarket/clob-client-ts/) — Official TypeScript / JavaScript SDK for the Polymarket CLOB API - typed clients, wallet integration (viem), order construction, and market data helpers.
+- [clob-client (Rust SDK)](https://apis.io/apis/polymarket/clob-client-rust/) — Official Rust SDK for the Polymarket CLOB API.
+- [Polymarket CLOB Market Data API](https://apis.io/apis/polymarket/polymarket-clob-market-data-api/) — Public CLOB market data.
+- [Polymarket CLOB Trade API](https://apis.io/apis/polymarket/polymarket-clob-trade-api/) — Order placement and management on the central-limit order book.
+- [Polymarket Gamma Events API](https://apis.io/apis/polymarket/polymarket-gamma-events-api/) — Read-only event metadata.
+- [Polymarket Gamma Markets API](https://apis.io/apis/polymarket/polymarket-gamma-markets-api/) — Read-only market metadata.
 
-## APIs
+### Published properties
 
-### Polymarket CLOB API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Central-limit order book REST API for Polymarket - place, cancel, and query orders, list markets and tokens, fetch order books and trades, and look up user positions. Used by traders and bots interacting with Polymarket's matched markets.
+#### AsyncAPI (1)
 
-- **Human URL:** [https://docs.polymarket.com/](https://docs.polymarket.com/)
-- **Base URL:** `https://clob.polymarket.com`
+Event-driven and webhook contracts.
 
-#### Tags
+- [Polymarket CLOB WebSocket API](https://apis.io/asyncapis/polymarket/polymarket-asyncapi/)
 
-- REST
-- Orders
-- Order Book
-- Markets
+#### Event channels (2)
 
-#### Properties
+Individual events and webhooks the provider emits.
 
-- [Documentation](https://docs.polymarket.com/)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [/ws/market](https://apis.io/channels/polymarket/ws-market/)
+- [/ws/user](https://apis.io/channels/polymarket/ws-user/)
 
-### Polymarket Gamma API
+#### Agentic access (1)
 
-Read-only metadata API for markets, events, tags, and categories - the surface that powers polymarket.com's listings and search. Useful for discovery and for stitching multiple binary markets into the broader events they belong to.
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- **Human URL:** [https://docs.polymarket.com/](https://docs.polymarket.com/)
-- **Base URL:** `https://gamma-api.polymarket.com`
+- [Polymarket Agentic Access](https://apis.io/agentic-access/polymarket/polymarket-agentic-access/)
 
-#### Tags
+#### Collections (5)
 
-- REST
-- Markets
-- Events
-- Metadata
+Postman and Open Collection request collections.
 
-#### Properties
+- [Polymarket APIs (CLOB and Gamma)](https://apis.io/collections/polymarket/open-polymarket/)
+- [Polymarket APIs (CLOB and Gamma) CLOB Market Data API](https://apis.io/collections/polymarket/open-polymarket-clob-market-data-api/)
+- [Polymarket APIs (CLOB and Gamma) CLOB Market Data CLOB Trade API](https://apis.io/collections/polymarket/open-polymarket-clob-trade-api/)
+- [Polymarket APIs (CLOB and Gamma) CLOB Market Data Gamma Events API](https://apis.io/collections/polymarket/open-polymarket-gamma-events-api/)
+- [Polymarket APIs (CLOB and Gamma) CLOB Market Data Gamma Markets API](https://apis.io/collections/polymarket/open-polymarket-gamma-markets-api/)
 
-- [Documentation](https://docs.polymarket.com/)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Governance rules (1)
 
-### Polymarket Data API
+Spectral rulesets for the provider's contracts.
 
-Historical and analytical data API exposing trades, prices, volumes, holders, and time-series aggregates across Polymarket markets, intended for research, dashboards, and quantitative use.
+- [Polymarket — asyncapi rules](https://apis.io/rules/polymarket/polymarket-asyncapi-spectral-rules/)
 
-- **Human URL:** [https://docs.polymarket.com/](https://docs.polymarket.com/)
-- **Base URL:** `https://data-api.polymarket.com`
+#### Security (2)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Data
-- Historical
-- Analytics
+- [Polymarket Authentication](https://apis.io/security/polymarket/polymarket-authentication/)
+- [Polymarket Domain Security](https://apis.io/security/polymarket/polymarket-domain-security/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://docs.polymarket.com/)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### Polymarket WebSocket
+- [Polymarket Plans Pricing](https://apis.io/plans/polymarket/polymarket-plans-pricing/)
 
-Real-time streaming feed for order book updates, trades, and market events on the Polymarket CLOB - used by trading clients to maintain a live view of the book without polling.
+#### Rate limits (1)
 
-- **Human URL:** [https://docs.polymarket.com/](https://docs.polymarket.com/)
-- **Base URL:** `wss://ws-subscriptions-clob.polymarket.com`
+Published request limits.
 
-#### Tags
+- [Polymarket Rate Limits](https://apis.io/rate-limits/polymarket/polymarket-rate-limits/)
 
-- WebSocket
-- Streaming
-- Order Book
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://docs.polymarket.com/)
-- [AsyncAPI](https://raw.githubusercontent.com/api-evangelist/polymarket/refs/heads/main/asyncapi/polymarket-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Polymarket Finops](https://apis.io/finops/polymarket/polymarket-finops/)
 
-### py-clob-client (Python SDK)
+## Where to find this API
 
-Official Python SDK for the Polymarket CLOB API - wallet signing, EIP-712 order construction, place / cancel / query, and market data helpers.
-
-- **Human URL:** [https://github.com/Polymarket/py-clob-client](https://github.com/Polymarket/py-clob-client)
-- **Base URL:** `https://github.com/Polymarket/py-clob-client`
-
-#### Tags
-
-- SDK
-- Python
-- CLOB
-
-#### Properties
-
-- [Repository](https://github.com/Polymarket/py-clob-client)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### clob-client (TypeScript SDK)
-
-Official TypeScript / JavaScript SDK for the Polymarket CLOB API - typed clients, wallet integration (viem), order construction, and market data helpers.
-
-- **Human URL:** [https://github.com/Polymarket/clob-client](https://github.com/Polymarket/clob-client)
-- **Base URL:** `https://github.com/Polymarket/clob-client`
-
-#### Tags
-
-- SDK
-- TypeScript
-- JavaScript
-- CLOB
-
-#### Properties
-
-- [Repository](https://github.com/Polymarket/clob-client)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### clob-client (Rust SDK)
-
-Official Rust SDK for the Polymarket CLOB API.
-
-- **Human URL:** [https://github.com/Polymarket/rust-clob-client](https://github.com/Polymarket/rust-clob-client)
-- **Base URL:** `https://github.com/Polymarket/rust-clob-client`
-
-#### Tags
-
-- SDK
-- Rust
-- CLOB
-
-#### Properties
-
-- [Repository](https://github.com/Polymarket/rust-clob-client)
-- [Postman Collection](collections/polymarket.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/polymarket.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://polymarket.com/)
 - [Documentation](https://docs.polymarket.com/)
-- [U S  Documentation](https://docs.polymarket.us/)
-- [Git Hub](https://github.com/Polymarket)
-- [Builders  Program](https://builders.polymarket.com/)
-- [Help  Desk](https://help.polymarket.com/)
-- [Status](https://status.polymarket.com/)
-- [LinkedIn](https://www.linkedin.com/company/polymarket/)
-- [L L Ms Txt](https://docs.polymarket.us/llms.txt)
+- [Support](https://help.polymarket.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 38.8** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 54.7 |
+| Contract governance | 11.4 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 5.3 |
+
+**Agent readiness 19.0** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/polymarket/](https://apis.io/providers/polymarket/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Polymarket: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/polymarket/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
