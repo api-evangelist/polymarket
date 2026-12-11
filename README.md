@@ -72,7 +72,7 @@ Polymarket is a decentralized prediction-market platform built on Polygon where 
 
 Everything profiled for Polymarket is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/polymarket/](https://apis.io/providers/polymarket/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (21)
 
 - [Polymarket CLOB API](https://apis.io/apis/polymarket/clob-api/) — Central-limit order book REST API for Polymarket - place, cancel, and query orders, list markets and tokens, fetch order books and trades, and look up user…
 - [Polymarket Gamma API](https://apis.io/apis/polymarket/gamma-api/) — Read-only metadata API for markets, events, tags, and categories - the surface that powers polymarket.com's listings and search. Useful for discovery and…
@@ -85,16 +85,27 @@ Everything profiled for Polymarket is published on APIs.io rather than in this r
 - [Polymarket CLOB Trade API](https://apis.io/apis/polymarket/polymarket-clob-trade-api/) — Order placement and management on the central-limit order book.
 - [Polymarket Gamma Events API](https://apis.io/apis/polymarket/polymarket-gamma-events-api/) — Read-only event metadata.
 - [Polymarket Gamma Markets API](https://apis.io/apis/polymarket/polymarket-gamma-markets-api/) — Read-only market metadata.
+- [Polymarket Account API](https://apis.io/apis/polymarket/polymarket-account-api/) — Account and authentication endpoints
+- [Polymarket Blp API](https://apis.io/apis/polymarket/polymarket-blp-api/) — The Blp API from Polymarket, for blp.
+- [Polymarket Data API](https://apis.io/apis/polymarket/polymarket-data-api/) — The Data API from Polymarket, for data.
+- [Polymarket Info API](https://apis.io/apis/polymarket/polymarket-info-api/) — The Info API from Polymarket, for info.
+- [Polymarket Market Data API](https://apis.io/apis/polymarket/polymarket-market-data-api/) — The Market Data API from Polymarket, for market data.
+- [Polymarket Markets API](https://apis.io/apis/polymarket/polymarket-markets-api/) — Market data endpoints
+- [Polymarket Notifications API](https://apis.io/apis/polymarket/polymarket-notifications-api/) — User notification endpoints
+- [Polymarket Rebates API](https://apis.io/apis/polymarket/polymarket-rebates-api/) — Maker rebate endpoints
+- [Polymarket Rewards API](https://apis.io/apis/polymarket/polymarket-rewards-api/) — Rewards and earnings endpoints
+- [Polymarket Trade API](https://apis.io/apis/polymarket/polymarket-trade-api/) — Trade endpoints
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
 - [Polymarket CLOB WebSocket API](https://apis.io/asyncapis/polymarket/polymarket-asyncapi/)
+- [Polymarket Webhooks](https://apis.io/asyncapis/polymarket/polymarket-webhooks/)
 
 #### Event channels (2)
 
@@ -109,6 +120,27 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Polymarket Agentic Access](https://apis.io/agentic-access/polymarket/polymarket-agentic-access/)
 
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [AccountLimits](https://apis.io/schemas/polymarket/polymarket-account-limits/)
+- [BuilderEarningsSummary](https://apis.io/schemas/polymarket/polymarket-builder-earnings-summary/)
+- [CompetitionAccount](https://apis.io/schemas/polymarket/polymarket-competition-account/)
+- [CompetitionDetail](https://apis.io/schemas/polymarket/polymarket-competition-detail/)
+- [Event](https://apis.io/schemas/polymarket/polymarket-event/)
+- [Instrument](https://apis.io/schemas/polymarket/polymarket-instrument/)
+- [Market](https://apis.io/schemas/polymarket/polymarket-market/)
+- [OrderData](https://apis.io/schemas/polymarket/polymarket-order-data/)
+- [OrderRequest](https://apis.io/schemas/polymarket/polymarket-order-request/)
+- [OrderResponse](https://apis.io/schemas/polymarket/polymarket-order-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Polymarket Context](https://apis.io/jsonld/polymarket/polymarket-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -119,11 +151,12 @@ Postman and Open Collection request collections.
 - [Polymarket APIs (CLOB and Gamma) CLOB Market Data Gamma Events API](https://apis.io/collections/polymarket/open-polymarket-gamma-events-api/)
 - [Polymarket APIs (CLOB and Gamma) CLOB Market Data Gamma Markets API](https://apis.io/collections/polymarket/open-polymarket-gamma-markets-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Polymarket — asyncapi rules](https://apis.io/rules/polymarket/polymarket-asyncapi-spectral-rules/)
+- [Polymarket API Rules](https://apis.io/rules/polymarket/polymarket-rules/)
 
 #### Security (2)
 
@@ -156,22 +189,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://polymarket.com/)
 - [Documentation](https://docs.polymarket.com/)
+- [Getting started](https://docs.polymarket.com/getting-started/sdks-apis)
+- [API reference](https://docs.polymarket.com/api-reference/predictions/overview)
 - [Support](https://help.polymarket.com/)
+- [Trust centre](https://polymarket.com/trust)
+- [Terms of service](https://polymarket.com/tos)
+- [Privacy policy](https://polymarket.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 54.7 |
+| Contract quality | 56.3 |
 | Contract governance | 11.4 |
-| Operational transparency | 36.8 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 26.2 |
-| Access clarity | 5.3 |
+| Access clarity | 10.6 |
 
-**Agent readiness 19.0** — agent-aware
+**Agent readiness 23.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -184,7 +222,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -194,6 +232,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 16.7** — Securities & Market Data
 
