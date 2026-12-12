@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Polymarket is a decentralized prediction-market platform built on Polygon where users buy and sell binary outcome shares in real-world events. Settlement is on-chain via the UMA optimistic oracle, while order matching runs through a hybrid central-limit order book (CLOB). Developer surface includes the CLOB API for order placement and market data, the Gamma API for market and event metadata, a Data API for historical and analytical reads, a WebSocket stream, and official CLOB client SDKs in TypeScript, Python, and Rust.
+Polymarket is a decentralized prediction‑market platform built on Polygon that enables users to buy and sell binary outcome shares for real‑world events. The platform settles outcomes on‑chain using the UMA optimistic oracle and matches orders through a hybrid central‑limit order book (CLOB). Its developer surface includes a RESTful CLOB API for order placement and market data, a Gamma API for market and event metadata, a Data API for historical and analytical reads, a WebSocket stream for real‑time updates, and official client SDKs in TypeScript, Python, and Rust. Polymarket aims to provide transparent, trustless market mechanisms for forecasting and speculation across a wide range of topics, leveraging blockchain security and decentralized governance.
 
 **Areas:** Prediction Markets · DeFi · Polygon · Order Book · Cryptocurrency · Markets · Polymarket · Real-Time
 
@@ -85,7 +85,6 @@ Everything profiled for Polymarket is published on APIs.io rather than in this r
 - [Polymarket CLOB Trade API](https://apis.io/apis/polymarket/polymarket-clob-trade-api/) — Order placement and management on the central-limit order book.
 - [Polymarket Gamma Events API](https://apis.io/apis/polymarket/polymarket-gamma-events-api/) — Read-only event metadata.
 - [Polymarket Gamma Markets API](https://apis.io/apis/polymarket/polymarket-gamma-markets-api/) — Read-only market metadata.
-- [Polymarket Account API](https://apis.io/apis/polymarket/polymarket-account-api/) — Account and authentication endpoints
 - [Polymarket Blp API](https://apis.io/apis/polymarket/polymarket-blp-api/) — The Blp API from Polymarket, for blp.
 - [Polymarket Data API](https://apis.io/apis/polymarket/polymarket-data-api/) — The Data API from Polymarket, for data.
 - [Polymarket Info API](https://apis.io/apis/polymarket/polymarket-info-api/) — The Info API from Polymarket, for info.
@@ -94,6 +93,7 @@ Everything profiled for Polymarket is published on APIs.io rather than in this r
 - [Polymarket Notifications API](https://apis.io/apis/polymarket/polymarket-notifications-api/) — User notification endpoints
 - [Polymarket Rebates API](https://apis.io/apis/polymarket/polymarket-rebates-api/) — Maker rebate endpoints
 - [Polymarket Rewards API](https://apis.io/apis/polymarket/polymarket-rewards-api/) — Rewards and earnings endpoints
+- [Polymarket Account API](https://apis.io/apis/polymarket/polymarket-account-api/) — Account and authentication endpoints
 - [Polymarket Trade API](https://apis.io/apis/polymarket/polymarket-trade-api/) — Trade endpoints
 
 ### Published properties
@@ -120,20 +120,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Polymarket Agentic Access](https://apis.io/agentic-access/polymarket/polymarket-agentic-access/)
 
-#### JSON Schema (10)
+#### JSON Schema (38)
 
 The data models the API reads and writes.
 
 - [AccountLimits](https://apis.io/schemas/polymarket/polymarket-account-limits/)
+- [BlpEnrollRequest](https://apis.io/schemas/polymarket/polymarket-blp-enroll-request/)
+- [BlpEnrollment](https://apis.io/schemas/polymarket/polymarket-blp-enrollment/)
+- [BlpLiquidations](https://apis.io/schemas/polymarket/polymarket-blp-liquidations/)
+- [BookRequest](https://apis.io/schemas/polymarket/polymarket-book-request/)
 - [BuilderEarningsSummary](https://apis.io/schemas/polymarket/polymarket-builder-earnings-summary/)
+- [BuilderTradesResponse](https://apis.io/schemas/polymarket/polymarket-builder-trades-response/)
+- [ClobMarketDetails](https://apis.io/schemas/polymarket/polymarket-clob-market-details/)
 - [CompetitionAccount](https://apis.io/schemas/polymarket/polymarket-competition-account/)
 - [CompetitionDetail](https://apis.io/schemas/polymarket/polymarket-competition-detail/)
 - [Event](https://apis.io/schemas/polymarket/polymarket-event/)
+- [FeeRate](https://apis.io/schemas/polymarket/polymarket-fee-rate/)
+- [GenericAccepted](https://apis.io/schemas/polymarket/polymarket-generic-accepted/)
 - [Instrument](https://apis.io/schemas/polymarket/polymarket-instrument/)
+- [LiveActivityMarket](https://apis.io/schemas/polymarket/polymarket-live-activity-market/)
 - [Market](https://apis.io/schemas/polymarket/polymarket-market/)
+- [MarketByTokenResponse](https://apis.io/schemas/polymarket/polymarket-market-by-token-response/)
+- [NegRisk](https://apis.io/schemas/polymarket/polymarket-neg-risk/)
+- [Notification](https://apis.io/schemas/polymarket/polymarket-notification/)
+- [OpenOrder](https://apis.io/schemas/polymarket/polymarket-open-order/)
+- [OrderBookSummary](https://apis.io/schemas/polymarket/polymarket-order-book-summary/)
 - [OrderData](https://apis.io/schemas/polymarket/polymarket-order-data/)
 - [OrderRequest](https://apis.io/schemas/polymarket/polymarket-order-request/)
 - [OrderResponse](https://apis.io/schemas/polymarket/polymarket-order-response/)
+- [OrdersResponse](https://apis.io/schemas/polymarket/polymarket-orders-response/)
+- …and 13 more published on APIs.io
 
 #### JSON-LD (1)
 
